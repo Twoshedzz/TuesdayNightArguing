@@ -29,4 +29,4 @@ export const GA_MEASUREMENT_ID = 'G-1X0V19M38G';
  * Empty until a token is created in the Cloudflare dashboard. Nothing is sent
  * while it is empty.
  */
-export const CLOUDFLARE_ANALYTICS_TOKEN = '';
+export const CLOUDFLARE_ANALYTICS_TOKEN = '89a688af0ecd47e487f9e4e8a6c742f2';
